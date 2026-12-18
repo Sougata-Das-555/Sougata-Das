@@ -17,7 +17,6 @@ I'm a second-year Computer Science student passionate about technology, Artifici
 ### 🛠️ Technologies & Skills
 
 - **Languages:** Python, C
-- **AI/ML:** Exploring Machine Learning and AI fundamentals
 - **Web Development:** HTML, CSS, JavaScript
 - **Tools:** Git, GitHub, VS Code
 - **Database:** MySQL.
@@ -32,7 +31,7 @@ I'm a second-year Computer Science student passionate about technology, Artifici
 
  🌱 My Philosophy
 
-"Learn continuously, build fearlessly, and innovate responsibly."
+"Believe in continuous self-improvement, the power of human connection, and using knowledge to make a meaningful difference."
 
 ### 🤝 Let's Connect!
 
